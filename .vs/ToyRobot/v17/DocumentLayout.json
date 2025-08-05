@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\budd\\source\\repos\\ToyRobot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99A839F8-D55C-43EC-B461-79218C19AB36}|ToyRobot\\ToyRobot.csproj|c:\\users\\budd\\source\\repos\\toyrobot\\toyrobot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99A839F8-D55C-43EC-B461-79218C19AB36}|ToyRobot\\ToyRobot.csproj|solutionrelative:toyrobot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3782DFC2-E61D-3A3F-FEEB-39958CDA5DC7}|ToyRobot.Tests\\ToyRobot.Tests.csproj|c:\\users\\budd\\source\\repos\\toyrobot\\toyrobot.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3782DFC2-E61D-3A3F-FEEB-39958CDA5DC7}|ToyRobot.Tests\\ToyRobot.Tests.csproj|solutionrelative:toyrobot.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\budd\\source\\repos\\ToyRobot\\ToyRobot\\Program.cs",
+              "RelativeDocumentMoniker": "ToyRobot\\Program.cs",
+              "ToolTip": "C:\\Users\\budd\\source\\repos\\ToyRobot\\ToyRobot\\Program.cs",
+              "RelativeToolTip": "ToyRobot\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:01:51.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\budd\\source\\repos\\ToyRobot\\ToyRobot.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ToyRobot.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\budd\\source\\repos\\ToyRobot\\ToyRobot.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "ToyRobot.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:48:03.85Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

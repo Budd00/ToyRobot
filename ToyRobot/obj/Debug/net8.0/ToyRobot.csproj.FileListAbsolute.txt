@@ -1,0 +1,14 @@
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\bin\Debug\net8.0\ToyRobot.exe
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\bin\Debug\net8.0\ToyRobot.deps.json
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\bin\Debug\net8.0\ToyRobot.runtimeconfig.json
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\bin\Debug\net8.0\ToyRobot.dll
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\bin\Debug\net8.0\ToyRobot.pdb
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.AssemblyInfoInputs.cache
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.AssemblyInfo.cs
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.csproj.CoreCompileInputs.cache
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.dll
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\refint\ToyRobot.dll
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.pdb
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ToyRobot.genruntimeconfig.cache
+C:\Users\budd\source\repos\ToyRobot\ToyRobot\obj\Debug\net8.0\ref\ToyRobot.dll
